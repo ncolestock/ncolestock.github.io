@@ -7,7 +7,6 @@ GitHub Pages at **https://nathan.colestock.me**.
 - Essays: each gets its own real folder, e.g. `/321-votes/` (`321-votes/index.html`)
 - Reading: `/reading/` (`reading/index.html`)
 - Thoughts (live X feed): `/thoughts/` (`thoughts/index.html`)
-- Call Your Shot: `/call-your-shot/` (`call-your-shot/index.html`, from `shots.json`)
 - Scripture index: `/index/` (`index/index.html`)
 - Shared styles: `style.css`
 - Shared headshot: `avatar.jpg` (also used as the default social-share image)
@@ -59,16 +58,3 @@ those from a list of status IDs, and a small script keeps the list current.
   chronologically, so re-runs never lose or reorder posts. Then commit + push.
 - **Add one by hand:** drop the status ID as a new first line inside the markers.
 - The account must stay **public** for embeds to render.
-
-## Call Your Shot
-
-`/call-your-shot/` lists public shots, newest first. Each entry has the date it
-was called, the date it must be true, the shot, and why. An optional `status`
-field can record the result later.
-
-To add a shot, prepend an object to `call-your-shot/shots.json` and run:
-
-```bash
-python3 scripts/build_call_your_shot.py
-```
-
